@@ -1,0 +1,58 @@
+.stopwatch{
+    text-align: center;
+    background-color: plum;
+    height: 250px;
+    width: 500px;
+    padding-top: 20px;
+    margin-left: 500px;
+    margin-top: 40px;
+    border-radius: 5px;
+    box-shadow: 5px 5px 5px gray;
+}
+.display{
+    margin-bottom: 20px;
+    font-size: 40px;
+    font-family: monospace;
+}
+.controls{
+    margin-top: 30px;
+}
+h1{
+    color: rgb(253, 73, 2);
+    font-family: monospace;
+    font-size: 30px;
+}
+button{
+    height: 50px;
+    width: 100px;
+    border-radius: 5px;
+}
+.start-button{
+    margin-right: 20px;
+    background-color: rgb(37, 219, 37);
+    font-weight: bolder;
+    font-family: monospace;
+    font-size: 20px;
+}
+.stop-button{
+    margin-right: 20px;
+    background-color: rgb(244, 21, 21);
+    font-weight: bolder;
+    font-family: monospace;
+    font-size: 20px;
+}
+.reset-button{
+    background-color: rgb(92, 161, 226);
+    font-weight: bolder;
+    font-family: monospace;
+    font-size: 20px;
+}
+.start-button:hover{
+    background-color: green;
+}
+.stop-button:hover{
+    background-color: rgb(152, 5, 5);
+}
+.reset-button:hover{
+    background-color: rgb(19, 77, 164);
+}
